@@ -1,6 +1,6 @@
 # OpenPLC Industrial Control Labs (IEC 61131-3 Ladder Logic)
 
-A collection of industrial control and automation modules designed, simulated, and verified in **OpenPLC Editor v4.4.1** using **Ladder Diagram (LD)** programming. Each module implements fail-safe interlocks, deterministic state latching, IEC timers (`TON`/`TOF`), and up-counters (`CTU`).
+A collection of industrial control and automation modules designed, simulated, and verified in **OpenPLC Editor v4.4.1** using **Ladder Diagram (LD)** programming. Each module implements fail-safe interlocks, deterministic state latching, IEC timers (`TON`/`TOF`), up-counters (`CTU`), finite state machines (FSM), and process simulation blocks.
 
 ## Repository Contents
 
@@ -9,7 +9,9 @@ A collection of industrial control and automation modules designed, simulated, a
 | **[01 - Motor Start/Stop Latch](./01.%20Motor%20Start%20and%20Stop%20Latch/)** | Three-Wire Motor Control | Seal-in latching circuit, Normally Closed (NC) fail-safe stop & overload interlocks |
 | **[02 - Delayed Pump Control & Cycle Counter](./02.%20Delayed%20pump%20control%20ctu/)** | Automated Water-Transfer Pump | Fault-unlatching request logic, `TON` startup delay (`T#5s`), falling-edge detection (`]N[`), `CTU` cycle counter |
 | **[03 - Cooling Fan Off-Delay Control](./03.%20Cooling%20Fan%20OFF%20Delay/)** | Thermal Post-Cooling Fan | `TOF` off-delay run-on timer (`T#5s`), immediate E-Stop override |
+| **[04 - Automatic Tank Filling System](./04.%20Automatic%20Tank%20Filling%20System/)** | Automated Tank Fill Controller | Integer-based Finite State Machine (`MOVE`), high-level sensor cutoff, NC stop & E-Stop fault state (`99`) |
+| **[05 - Automatic Tank Filling and Draining](./05.%20Automatic%20Tank%20Filling%20and%20Draining%20with%20working%20level%20sensors/)** | Closed-Loop Fill & Drain Batch Process | Multi-state FSM (`Idle`/`Fill`/`Drain`/`Fault`), 1 Hz `TON` clock pulse, `ADD`/`SUB`/`LIMIT` plant simulation, `GT`/`LE` virtual level sensors |
 
 ## Tools & Standards
-* **IDE & Simulator:** OpenPLC Editor v4.4.1 (Autonomy Edge)
-* **Standard:** IEC 61131-3 Ladder Diagram (LD)
+- **IDE & Simulator:** OpenPLC Editor v4.4.1 (Autonomy Edge)
+- **Standard:** IEC 61131-3 Ladder Diagram (LD)
