@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "name": "Day10_Analog_Instrumentation",
+    "type": "plc-project"
+  },
+  "data": {
+    "dataTypes": [],
+    "globalVariableLists": [],
+    "pous": [],
+    "configuration": {
+      "resource": {
+        "tasks": [
+          {
+            "name": "task0",
+            "triggering": "Cyclic",
+            "interval": "T#20ms",
+            "priority": 1
+          }
+        ],
+        "instances": [
+          {
+            "name": "instance0",
+            "program": "main",
+            "task": "task0"
+          }
+        ],
+        "globalVariables": []
+      }
+    },
+    "libraries": [],
+    "debugVariables": {
+      "pous": {
+        "main": [
+          "Temp_mA",
+          "Pressure_mA",
+          "Level_mA",
+          "Temperature_C",
+          "Pressure_bar",
+          "Level_percent"
+        ]
+      }
+    }
+  }
+}

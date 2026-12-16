@@ -11,6 +11,8 @@ A collection of industrial control and automation modules designed, simulated, a
 | **[03 - Cooling Fan Off-Delay Control](./03.%20Cooling%20Fan%20OFF%20Delay/)** | Thermal Post-Cooling Fan | `TOF` off-delay run-on timer (`T#5s`), immediate E-Stop override |
 | **[04 - Automatic Tank Filling System](./04.%20Automatic%20Tank%20Filling%20System/)** | Automated Tank Fill Controller | Integer-based Finite State Machine (`MOVE`), high-level sensor cutoff, NC stop & E-Stop fault state (`99`) |
 | **[05 - Automatic Tank Filling and Draining](./05.%20Automatic%20Tank%20Filling%20and%20Draining%20with%20working%20level%20sensors/)** | Closed-Loop Fill & Drain Batch Process | Multi-state FSM (`Idle`/`Fill`/`Drain`/`Fault`), 1 Hz `TON` clock pulse, `ADD`/`SUB`/`LIMIT` plant simulation, `GT`/`LE` virtual level sensors |
+| **[06 - Analog Instrumentation Simulator](./06.%20Analog%20Instrumentation%20Simulator/)** | 4–20 mA Signal Scaling & Diagnostics | Floating-point arithmetic (`SUB`, `DIV`, `MUL`), `LT`/`GT` out-of-range fault detection (`< 3.6 mA` / `> 21 mA`) |
+
 
 ## Tools & Standards
 - **IDE & Simulator:** OpenPLC Editor v4.4.1 (Autonomy Edge)
