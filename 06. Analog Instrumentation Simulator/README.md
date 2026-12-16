@@ -53,9 +53,9 @@ Each channel removes the `4.0 mA` live-zero offset, normalizes against the `16.0
 
 $$\text{PV} = \left(\frac{I_{\text{mA}} - 4.0}{16.0}\right) \times \text{Range}$$
 
-* **Temperature (`0–150 °C`):** $\text{Temperature\_C} = \frac{\text{Temp\_mA} - 4.0}{16.0} \times 150.0$
-* **Pressure (`0–10 bar`):** $\text{Pressure\_bar} = \frac{\text{Pressure\_mA} - 4.0}{16.0} \times 10.0$
-* **Tank Level (`0–100 %`):** $\text{Level\_percent} = \frac{\text{Level\_mA} - 4.0}{16.0} \times 100.0$
+* **Temperature (`0–150 °C`):** `Temperature_C = ((Temp_mA - 4.0) / 16.0) * 150.0`
+* **Pressure (`0–10 bar`):** `Pressure_bar = ((Pressure_mA - 4.0) / 16.0) * 10.0`
+* **Tank Level (`0–100 %`):** `Level_percent = ((Level_mA - 4.0) / 16.0) * 100.0`
 
 ### 2. NAMUR-Style Out-of-Range Diagnostics (`LT` / `GT` / `OR`)
 To distinguish a valid `4.0 mA` zero-scale reading from a broken wire or short circuit, each channel evaluates:
