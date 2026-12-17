@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "name": "Instrument PLC Integreation",
+    "type": "plc-project"
+  },
+  "data": {
+    "dataTypes": [],
+    "globalVariableLists": [],
+    "pous": [],
+    "configuration": {
+      "resource": {
+        "tasks": [
+          {
+            "name": "task0",
+            "triggering": "Cyclic",
+            "interval": "T#20ms",
+            "priority": 1
+          }
+        ],
+        "instances": [
+          {
+            "name": "instance0",
+            "program": "main",
+            "task": "task0"
+          }
+        ],
+        "globalVariables": []
+      }
+    },
+    "libraries": [],
+    "debugVariables": {
+      "pous": {
+        "main": [
+          "Level_mA",
+          "Temperature_mA",
+          "Level_percent",
+          "Temperature_C",
+          "Level_Offset",
+          "Level_Fraction",
+          "Temp_Offset",
+          "Temp_Fraction",
+          "ValvePositionCmd",
+          "Valve_mA",
+          "Valve_Fraction"
+        ]
+      }
+    }
+  }
+}
