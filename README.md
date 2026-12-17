@@ -12,7 +12,7 @@ A collection of industrial control and automation modules designed, simulated, a
 | **[04 - Automatic Tank Filling System](./04.%20Automatic%20Tank%20Filling%20System/)** | Automated Tank Fill Controller | Integer-based Finite State Machine (`MOVE`), high-level sensor cutoff, NC stop & E-Stop fault state (`99`) |
 | **[05 - Automatic Tank Filling and Draining](./05.%20Automatic%20Tank%20Filling%20and%20Draining%20with%20working%20level%20sensors/)** | Closed-Loop Fill & Drain Batch Process | Multi-state FSM (`Idle`/`Fill`/`Drain`/`Fault`), 1 Hz `TON` clock pulse, `ADD`/`SUB`/`LIMIT` plant simulation, `GT`/`LE` virtual level sensors |
 | **[06 - Analog Instrumentation Simulator](./06.%20Analog%20Instrumentation%20Simulator/)** | 4–20 mA Signal Scaling & Diagnostics | Floating-point arithmetic (`SUB`, `DIV`, `MUL`), `LT`/`GT` out-of-range fault detection (`< 3.6 mA` / `> 21 mA`) |
-| **[07 - Instrument-to-PLC Integration](./07.%20Instrument-to-PLC%20Integration/)** | Bidirectional 4–20 mA AI/AO Integration | AI engineering scaling (`SUB`/`DIV`/`MUL`), AO inverse valve command scaling (`DIV`/`MUL`/`ADD`), signal architecture & troubleshooting |
+| **[07 - Instrument-to-PLC Integration](./07.%20Instrument%20PLC%20Integration/)** | Bidirectional 4–20 mA AI/AO Integration | AI engineering scaling (`SUB`/`DIV`/`MUL`), AO inverse valve command scaling (`DIV`/`MUL`/`ADD`), signal architecture & troubleshooting |
 
 
 ## Tools & Standards
